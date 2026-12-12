@@ -47,10 +47,10 @@ flowchart LR
 
 | Item | Value |
 |---|---|
-| Synthetic trips generated | `<number>` |
-| Rows dropped by data quality rules | `<number>` |
-| Model ROC-AUC on held-out data | `<value>` |
-| Registered model | `ride.ml.cancel_model` (alias: `champion`) |
+| Synthetic trips generated | `37400` |
+| Rows dropped by data quality rules | `<4850>` |
+| Model ROC-AUC on held-out data | `<0.504>` |
+| Registered model | `ride.ml.cancel_model` |
 
 The model learns the cancellation patterns I coded into the generator, so these numbers only show that the training, tracking and registration workflow works end to end.
 
